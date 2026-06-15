@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Hernando Ferdinand</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="aurora-bg"></div>
+
+    <nav>
+        <a href="index.html" class="logo">Hernando<span>Ferdinand</span></a>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container" style="display: flex; align-items: center; min-height: 80vh;">
+        <div style="max-width: 800px; animation: fadeInUp 1s ease;">
+            <p style="color: var(--glow-2); font-weight: 600; letter-spacing: 2px; margin-bottom: 20px;">PORTFOLIO SUBMISSION 2026</p>
+            <h1 style="font-size: 4.5rem; line-height: 1.1; margin-bottom: 30px; font-weight: 800;">
+                Versatile <br><span style="background: linear-gradient(to right, var(--glow-1), var(--glow-2)); -webkit-background-clip: text; color: transparent;">Achiever.</span>
+            </h1>
+            <p style="font-size: 1.25rem; color: var(--text-muted); margin-bottom: 40px; font-weight: 300;">
+                Business undergraduate with hands-on experience in client follow-up, marketing, negotiation, and organizational activities. Demonstrated leadership skills through managing teams of 4–6 members and contributing to collaborative projects in fast-paced environments. Strong interest in business development, sales strategy, and communication, with a proactive mindset toward problem-solving and achieving results.
+            </p>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <a href="projects.html" class="btn-glow">Explore My Work</a>
+                <a href="about.html" class="btn-glow" style="background: rgba(255,255,255,0.05); box-shadow: none; border: 1px solid var(--glass-border);">About Me</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        hamburger.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+    </script>
+</body>
+</html>

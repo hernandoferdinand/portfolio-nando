@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Hernando Ferdinand</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="aurora-bg"></div>
+
+    <nav>
+        <a href="index.html" class="logo">Hernando<span>Ferdinand</span></a>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container" style="display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh;">
+        <h2 class="section-title">Behind the <span style="color: var(--glow-2);">Ideas</span></h2>
+        
+        <div class="glass-card" style="margin-top: 20px; max-width: 900px; width: 100%;">
+            <h3 style="font-size: 2.5rem; margin-bottom: 25px; background: linear-gradient(to right, var(--text-main), var(--glow-2)); -webkit-background-clip: text; color: transparent;">
+                Hi, I'm Nando!
+            </h3>
+            
+            <p style="color: var(--text-muted); margin-bottom: 20px; font-size: 1.15rem; line-height: 1.8;">
+                I am a Business undergraduate at BINUS University driven by a long-term vision of building companies and creating products that solve real-world problems. Through experience in property marketing, personal assistance, and event coordination, I have developed strong communication, adaptability, and problem-solving skills in fast-paced environments. 
+            </p>
+            
+            <p style="color: var(--text-muted); margin-bottom: 40px; font-size: 1.15rem; line-height: 1.8;">
+                I am particularly interested in the intersection of business, technology, and innovation, and I continuously seek opportunities to learn, experiment, and create value. My goal is to leverage technology not only as a tool, but as a platform for building impactful businesses and leading meaningful change.
+            </p>
+            
+            <h4 style="margin-bottom: 20px; font-size: 1.2rem; color: var(--glow-1); letter-spacing: 1px; text-transform: uppercase;">Core Expertise</h4>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+                <span class="tech-pill">Statistical Analysis</span>
+                <span class="tech-pill">Sales & Negotiation</span>
+                <span class="tech-pill">Business Development</span>
+                <span class="tech-pill">Research & Market Analysis</span>
+                <span class="tech-pill">Event & Project Coordination</span>
+                <span class="tech-pill">UI/UX Prototyping</span>
+                <span class="tech-pill">Data Visualization</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        hamburger.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+    </script>
+</body>
+</html>

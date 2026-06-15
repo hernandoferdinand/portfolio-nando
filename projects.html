@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Hernando Ferdinand</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-link {
+            display: inline-block;
+            margin-top: 15px;
+            margin-right: 10px;
+            font-size: 0.9rem;
+            color: var(--glow-2);
+            text-decoration: none;
+            font-weight: 600;
+            border-bottom: 1px solid transparent;
+            transition: 0.3s;
+        }
+        .project-link:hover {
+            color: var(--text-main);
+            border-bottom: 1px solid var(--glow-2);
+        }
+        .project-meta-info {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="aurora-bg"></div>
+
+    <nav>
+        <a href="index.html" class="logo">Hernando<span>Ferdinand</span></a>
+        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html" class="active">Projects</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <h2 class="section-title">Selected <span style="color: var(--glow-1);">Works</span></h2>
+        <p class="section-subtitle">A curated collection of my business development, research, and tech-integrated projects.</p>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; margin-top: 40px;">
+
+            <div class="glass-card" style="padding: 40px; display: flex; flex-direction: column; transition: transform 0.3s; cursor: default;">
+                <div class="project-category" style="margin-bottom: 15px;">Marketing Agency Startup</div>
+                <h3 class="project-title" style="font-size: 2.2rem; margin-bottom: 10px;">TAKTIKA</h3>
+                
+                <div class="project-meta-info">
+                    <span><strong>Year:</strong> 2025 | <strong>Type:</strong> Class Project</span>
+                    <span><strong>Role:</strong> Founder & Managing Director</span>
+                </div>
+
+                <p style="color: var(--text-muted); margin-bottom: 25px; font-size: 1.05rem; flex-grow: 1; line-height: 1.6;">
+                    Taktika is a performance-based marketing agency dedicated to local SMEs, focusing on risk-mitigated campaigns that convert ad spend into measurable revenue, leads, or foot traffic. It strips away complex marketing jargon by using streamlined, data-driven dashboards to show business owners their exact return on investment and customer acquisition costs.
+                </p>
+                
+                <div style="margin-bottom: 20px;">
+                    <span class="tech-pill">Data Dashboard</span>
+                    <span class="tech-pill">SME Growth</span>
+                    <span class="tech-pill">Marketing</span>
+                </div>
+
+                <div>
+                    <a href="https://agent-output-75029109.figma.site" target="_blank" class="project-link">🔗 View Figma</a>
+                    <a href="https://drive.google.com/drive/folders/1rSuDmevGWWHt8hhMoxvg0I3mQ2Xipnu0?usp=sharing" target="_blank" class="project-link">📂 View Files</a>
+                </div>
+            </div>
+
+            <div class="glass-card" style="padding: 40px; display: flex; flex-direction: column; transition: transform 0.3s; cursor: default;">
+                <div class="project-category" style="margin-bottom: 15px; color: var(--glow-1);">Business Research & Analysis</div>
+                <h3 class="project-title" style="font-size: 2.2rem; margin-bottom: 10px;">Krakatau Steel</h3>
+                
+                <div class="project-meta-info">
+                    <span><strong>Year:</strong> 2026 | <strong>Type:</strong> Individual Project</span>
+                    <span><strong>Role:</strong> Lead Researcher</span>
+                </div>
+
+                <p style="color: var(--text-muted); margin-bottom: 25px; font-size: 1.05rem; flex-grow: 1; line-height: 1.6;">
+                    This paper analyzes the successful business turnaround of PT Krakatau Steel (Persero) Tbk, highlighting how massive debt restructuring, balanced portfolio management, and government-backed market protection enabled the enterprise to achieve a net profit of $325.46 million. It provides actionable recommendations toward a digitally integrated, eco-friendly green steel framework.
+                </p>
+                
+                <div style="margin-bottom: 20px;">
+                    <span class="tech-pill">Business Turnaround</span>
+                    <span class="tech-pill">Green Steel</span>
+                    <span class="tech-pill">Market Research</span>
+                </div>
+
+                <div>
+                    <a href="https://drive.google.com/drive/folders/1bHi2eCwzPBeML92bznv_vMSjdHJpKxgL?usp=sharing" target="_blank" class="project-link">📂 Read Paper</a>
+                </div>
+            </div>
+
+            <div class="glass-card" style="padding: 40px; display: flex; flex-direction: column; transition: transform 0.3s; cursor: default;">
+                <div class="project-category" style="margin-bottom: 15px;">Agribusiness & IoT Tech</div>
+                <h3 class="project-title" style="font-size: 2.2rem; margin-bottom: 10px;">NutriYOLK</h3>
+                
+                <div class="project-meta-info">
+                    <span><strong>Year:</strong> 2026 | <strong>Type:</strong> Class Project</span>
+                    <span><strong>Role:</strong> Operation Mgr. & Co-Project Mgr.</span>
+                </div>
+
+                <p style="color: var(--text-muted); margin-bottom: 25px; font-size: 1.05rem; flex-grow: 1; line-height: 1.6;">
+                    An organic poultry agribusiness startup that produces premium, personalized functional eggs tailored to specific consumer nutritional needs. The venture integrates modern farming practices with IoT monitoring technology and QR-code transparency while maintaining environmental sustainability through converting waste into commercial organic fertilizer.
+                </p>
+                
+                <div style="margin-bottom: 20px;">
+                    <span class="tech-pill">IoT Monitoring</span>
+                    <span class="tech-pill">Project Management</span>
+                    <span class="tech-pill">Sustainability</span>
+                </div>
+
+                <div>
+                    <a href="https://drive.google.com/drive/folders/1IsSEm4wylZxcxx7qZtVVvcR6qvCrmclC?usp=sharing" target="_blank" class="project-link">📂 View Proposal</a>
+                </div>
+            </div>
+
+            <div class="glass-card" style="padding: 40px; display: flex; flex-direction: column; transition: transform 0.3s; cursor: default;">
+                <div class="project-category" style="margin-bottom: 15px; color: var(--glow-1);">Quantitative Research</div>
+                <h3 class="project-title" style="font-size: 2.2rem; margin-bottom: 10px; line-height: 1.1;">Gen Z Housing Affordability</h3>
+                
+                <div class="project-meta-info">
+                    <span><strong>Year:</strong> 2026 | <strong>Type:</strong> Research Proposal</span>
+                    <span><strong>Role:</strong> Lead Researcher</span>
+                </div>
+
+                <p style="color: var(--text-muted); margin-bottom: 25px; font-size: 1.05rem; flex-grow: 1; line-height: 1.6;">
+                    This quantitative research proposal examines how the lifestyle of Generation Z living in Indonesian metropolitan areas influences their housing affordability. Specifically, it explores whether their modern consumption patterns and lifestyle choices directly restrict their ability to buy homes, or if this relationship is mediated by their personal financial behavior.
+                </p>
+                
+                <div style="margin-bottom: 20px;">
+                    <span class="tech-pill">Quantitative Research</span>
+                    <span class="tech-pill">Data Analysis</span>
+                    <span class="tech-pill">Financial Behavior</span>
+                </div>
+
+                <div>
+                    <a href="https://drive.google.com/drive/folders/17N7EeKEoRGhtn4QizlyDP_iYacGClDpV?usp=sharing" target="_blank" class="project-link">📂 Read Proposal</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+        hamburger.addEventListener('click', () => { navLinks.classList.toggle('active'); });
+    </script>
+</body>
+</html>
